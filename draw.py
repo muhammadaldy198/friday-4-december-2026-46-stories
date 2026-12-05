@@ -265,6 +265,7 @@ def draw_map(d, box):
     text(d, (x0 + 10, y1 - 17), "Europe pins enlarged in list order 1 · 8 · 14 · 15", font(SANS_I, 8), MUTED)
 
 
+# Titik masuk utama untuk menggambar edisi ini.
 def main():
     # Fixed grid: every card shares column edges and row baselines.
     img = Image.new("RGB", (W, H), CREAM)
